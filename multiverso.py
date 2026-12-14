@@ -40,3 +40,13 @@ if __name__ == "__main__":
     for nombre in universos:
         print(f"{nombre}: {contar_heroes(nombre)} héroes")
 
+
+
+def transferir_heroe(origen, destino, heroe):
+    if origen not in universos or destino not in universos:
+        return False
+    if heroe not in universos[origen] or heroe in universos[destino]:
+        return False
+    universos[origen].remove(heroe)
+    universos[destino].append(heroe)
+    return True
