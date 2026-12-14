@@ -13,8 +13,9 @@ def obtener_heroes(universo):
     return universos.get(universo, [])
 
 
+
 def contar_heroes(universo):
-    """Cuenta cuántos héroes tiene un universo."""
+    """Cuenta los héroes de un universo."""
     return len(obtener_heroes(universo))
 
 
